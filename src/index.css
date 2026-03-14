@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 20% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 10%;
+
+    --primary: 263 54% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --primary-hover: 263 54% 43%;
+    --primary-light: 263 60% 96%;
+    --primary-glow: 263 80% 65%;
+
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 20% 10%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 263 60% 96%;
+    --accent-foreground: 263 54% 53%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 14% 95%;
+    --ring: 263 54% 53%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 10% 30%;
+    --sidebar-primary: 263 54% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 263 60% 96%;
+    --sidebar-accent-foreground: 263 54% 53%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 263 54% 53%;
+
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    --gradient-purple: linear-gradient(135deg, hsl(263 54% 53%), hsl(263 80% 65%));
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%) 90%, hsl(263 60% 96%) 100%);
+    --shadow-card: 0 1px 3px 0 hsl(220 20% 10% / 0.06), 0 1px 2px -1px hsl(220 20% 10% / 0.06);
+    --shadow-card-hover: 0 4px 12px 0 hsl(220 20% 10% / 0.1);
+    --shadow-purple: 0 4px 14px -3px hsl(263 54% 53% / 0.3);
+  }
+
+  .dark {
+    --background: 220 20% 6%;
+    --foreground: 0 0% 95%;
+    --card: 220 20% 9%;
+    --card-foreground: 0 0% 95%;
+    --popover: 220 20% 9%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 263 60% 65%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 263 60% 55%;
+    --primary-light: 263 30% 15%;
+    --primary-glow: 263 80% 70%;
+    --secondary: 220 15% 15%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 220 15% 15%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 263 30% 15%;
+    --accent-foreground: 263 60% 65%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 95%;
+    --border: 220 15% 18%;
+    --input: 220 15% 15%;
+    --ring: 263 60% 65%;
+    --sidebar-background: 220 20% 8%;
+    --sidebar-foreground: 0 0% 85%;
+    --sidebar-primary: 263 60% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 263 30% 15%;
+    --sidebar-accent-foreground: 263 60% 65%;
+    --sidebar-border: 220 15% 18%;
+    --sidebar-ring: 263 60% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .gradient-purple {
+    background: var(--gradient-purple);
+  }
+  .gradient-subtle {
+    background: var(--gradient-subtle);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-card-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+  .shadow-purple {
+    box-shadow: var(--shadow-purple);
+  }
+}
